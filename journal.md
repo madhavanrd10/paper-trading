@@ -1,6 +1,6 @@
-﻿# Paper Swing Trading Journal
+# Paper Swing Trading Journal
 
-**Last Updated:** 2026-12-20 12:04 IST  
+**Last Updated:** 2026-12-20 12:15 IST  
 **Universe:** Official Nifty 50 + Nifty Midcap 50 (100/100 scanned)  
 **Rules:** Rs 5,000/trade | Max 1 open position | 1D chart: >50 & >200 EMA, Swing-Low SL (2.5–7.5%), 2:1 Target, Green>Red Vol (15d), RSI 40–58 turning up
 

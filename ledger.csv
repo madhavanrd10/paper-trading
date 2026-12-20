@@ -1,2 +1,2 @@
-﻿"TradeId","Symbol","Index","EntryDate","EntryPrice","Qty","InvestedINR","StopLoss","Target","RiskPct","TargetPct","Status","ExitDate","ExitPrice","ExitReason","GrossPnL","ChargesINR","STCG_TaxEst","NetPnL","DaysHeld","EntryNotes"
+"TradeId","Symbol","Index","EntryDate","EntryPrice","Qty","InvestedINR","StopLoss","Target","RiskPct","TargetPct","Status","ExitDate","ExitPrice","ExitReason","GrossPnL","ChargesINR","STCG_TaxEst","NetPnL","DaysHeld","EntryNotes"
 "PT-001","JSWSTEEL","Nifty 50","2026-12-18","1325.4","3","3976.2","1286.73","1402.74","2.92","5.84","OPEN","","","","","","","","0","EMA50=1304.66; EMA200=1256.64; RSI=52.98 (prev 49.12); VolRatio=2.01; SwLow=1293.2"
