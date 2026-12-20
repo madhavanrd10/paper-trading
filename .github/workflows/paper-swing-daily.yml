@@ -1,0 +1,43 @@
+name: Paper Swing Trader (Daily NSE Check)
+
+on:
+  schedule:
+    # Weekdays (Mon-Fri) at 12:30 UTC = 6:00 PM IST
+    - cron: '30 12 * * 1-5'
+  workflow_dispatch: # Allows manual "Run workflow" button anytime
+
+permissions:
+  contents: write
+
+jobs:
+  scan-and-update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run NSE paper swing scanner
+        shell: pwsh
+        run: ./scanner.ps1
+
+      - name: Write daily journal to GitHub Job Summary
+        shell: pwsh
+        run: |
+          if (Test-Path ./journal.md) {
+            Get-Content -Raw ./journal.md | Add-Content -Path $env:GITHUB_STEP_SUMMARY
+          }
+
+      - name: Commit updated ledger, journal, and daily scan
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add journal.md ledger.csv scans/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: daily NSE paper-trading update $(TZ=Asia/Kolkata date +%Y-%m-%d)"
+            git push
+          fi
