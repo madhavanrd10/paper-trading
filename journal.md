@@ -1,11 +1,11 @@
 # Paper Swing Trading Journal
 
-**Last Updated:** 2026-12-20 12:15 IST  
+**Last Updated:** 2026-12-22 02:44 IST  
 **Universe:** Official Nifty 50 + Nifty Midcap 50 (100/100 scanned)  
 **Rules:** Rs 5,000/trade | Max 1 open position | 1D chart: >50 & >200 EMA, Swing-Low SL (2.5–7.5%), 2:1 Target, Green>Red Vol (15d), RSI 40–58 turning up
 
 ## 1. Market Regime (Nifty 50 Index)
-- **Date:** 2026-12-18 | **Close:** 25728.55 | **EMA 50:** 24933.57 | **EMA 200:** 24333.33 | **RSI(14):** 57.19
+- **Date:** 2026-12-18 | **Close:** 25728.55 | **EMA 50:** 24933.57 | **EMA 200:** 24332.75 | **RSI(14):** 57.19
 - **Status:** **UPTREND (Above 50 & 200 EMA)**
 
 ## Open Paper Position
@@ -22,9 +22,9 @@
 ## 4/4 Filter Matches Today (Affordable <= Rs 5,000)
 | Symbol | Index | Close | EMA50 | EMA200 | RSI (prev) | Vol Ratio | SL (Risk%) | Target (Reward%) | Qty |
 |---|---|---|---|---|---|---|---|---|---|
-| JSWSTEEL | Nifty 50 | Rs 1325.4 | 1304.66 | 1256.64 | 52.98 (49.12) | 2.01x | Rs 1286.73 (-2.92%) | Rs 1402.74 (+5.84%) | 3 |
-| GRASIM | Nifty 50 | Rs 3136.8 | 3101.74 | 3035.91 | 52.66 (49.78) | 1.51x | Rs 2991.17 (-4.64%) | Rs 3428.06 (+9.29%) | 1 |
-| BAJFINANCE | Nifty 50 | Rs 1088 | 1058.5 | 1010.56 | 52.96 (49.44) | 1.33x | Rs 1038.38 (-4.56%) | Rs 1187.24 (+9.12%) | 4 |
+| JSWSTEEL | Nifty 50 | Rs 1325.4 | 1304.66 | 1256.58 | 52.98 (49.12) | 2.01x | Rs 1286.73 (-2.92%) | Rs 1402.74 (+5.84%) | 3 |
+| GRASIM | Nifty 50 | Rs 3136.8 | 3101.74 | 3035.86 | 52.66 (49.78) | 1.51x | Rs 2991.17 (-4.64%) | Rs 3428.06 (+9.29%) | 1 |
+| BAJFINANCE | Nifty 50 | Rs 1088 | 1058.5 | 1010.59 | 52.96 (49.44) | 1.33x | Rs 1038.38 (-4.56%) | Rs 1187.24 (+9.12%) | 4 |
 
 ## Near-Misses (3/4 Filters, In Uptrend, <= Rs 5,000)
 | Symbol | Index | Close | RSI (prev) | Vol Ratio | SL Risk% | Missing Filter |
