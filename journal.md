@@ -1,11 +1,11 @@
 # Paper Swing Trading Journal
 
-**Last Updated:** 2026-12-26 00:25 IST  
+**Last Updated:** 2026-12-29 04:21 IST  
 **Universe:** Official Nifty 50 + Nifty Midcap 50 (100/100 scanned)  
 **Rules:** Rs 5,000/trade | Max 1 open position | 1D chart: >50 & >200 EMA, Swing-Low SL (2.5–7.5%), 2:1 Target, Green>Red Vol (15d), RSI 40–58 turning up
 
 ## 1. Market Regime (Nifty 50 Index)
-- **Date:** 2026-12-24 | **Close:** 25280.4 | **EMA 50:** 25010.62 | **EMA 200:** 24376.7 | **RSI(14):** 46.07
+- **Date:** 2026-12-24 | **Close:** 25280.4 | **EMA 50:** 25010.62 | **EMA 200:** 24376.14 | **RSI(14):** 46.07
 - **Status:** **UPTREND (Above 50 & 200 EMA)**
 
 ## Open Paper Position
@@ -22,7 +22,7 @@
 ## 4/4 Filter Matches Today (Affordable <= Rs 5,000)
 | Symbol | Index | Close | EMA50 | EMA200 | RSI (prev) | Vol Ratio | SL (Risk%) | Target (Reward%) | Qty |
 |---|---|---|---|---|---|---|---|---|---|
-| GRASIM | Nifty 50 | Rs 3123.4 | 3101.46 | 3038.35 | 51.57 (49.51) | 1.53x | Rs 2991.17 (-4.23%) | Rs 3387.86 (+8.47%) | 1 |
+| GRASIM | Nifty 50 | Rs 3123.4 | 3101.46 | 3038.33 | 51.57 (49.51) | 1.53x | Rs 2991.17 (-4.23%) | Rs 3387.86 (+8.47%) | 1 |
 
 ## Near-Misses (3/4 Filters, In Uptrend, <= Rs 5,000)
 | Symbol | Index | Close | RSI (prev) | Vol Ratio | SL Risk% | Missing Filter |
