@@ -1,17 +1,17 @@
 # Paper Swing Trading Journal
 
-**Last Updated:** 2027-01-01 01:34 IST  
+**Last Updated:** 2027-01-02 01:45 IST  
 **Universe:** Official Nifty 50 + Nifty Midcap 50 (100/100 scanned)  
 **Rules:** Rs 5,000/trade | Max 1 open position | 1D chart: >50 & >200 EMA, Swing-Low SL (2.5–7.5%), 2:1 Target, Green>Red Vol (15d), RSI 40–58 turning up
 
 ## 1. Market Regime (Nifty 50 Index)
-- **Date:** 2026-12-30 | **Close:** 25078.65 | **EMA 50:** 25037 | **EMA 200:** 24401.64 | **RSI(14):** 41.9
+- **Date:** 2026-12-31 | **Close:** 25309.9 | **EMA 50:** 25047.7 | **EMA 200:** 24410.41 | **RSI(14):** 47.99
 - **Status:** **UPTREND (Above 50 & 200 EMA)**
 
 ## Open Paper Position
-| Trade | Symbol | Entry | Latest (2026-12-30) | Qty | Invested | SL | Target | Unrlzd Gross | Est Net (after fees/tax) | Days |
+| Trade | Symbol | Entry | Latest (2026-12-31) | Qty | Invested | SL | Target | Unrlzd Gross | Est Net (after fees/tax) | Days |
 |---|---|---|---|---|---|---|---|---|---|---|
-| PT-001 | **JSWSTEEL** | Rs 1325.4 (2026-12-18) | Rs 1286.8 | 3 | Rs 3976.2 | Rs 1286.73 (-0.01%) | Rs 1402.74 (+9.01%) | Rs -115.8 | Rs -159.92 | 12 |
+| PT-001 | **JSWSTEEL** | Rs 1325.4 (2026-12-18) | Rs 1307.1 | 3 | Rs 3976.2 | Rs 1286.73 (-1.56%) | Rs 1402.74 (+7.32%) | Rs -54.9 | Rs -99.08 | 13 |
 
 *Entry Notes:* EMA50=1304.66; EMA200=1256.64; RSI=52.98 (prev 49.12); VolRatio=2.01; SwLow=1293.2
 
@@ -22,18 +22,20 @@
 ## 4/4 Filter Matches Today (Affordable <= Rs 5,000)
 | Symbol | Index | Close | EMA50 | EMA200 | RSI (prev) | Vol Ratio | SL (Risk%) | Target (Reward%) | Qty |
 |---|---|---|---|---|---|---|---|---|---|
-| GRASIM | Nifty 50 | Rs 3176 | 3105.6 | 3041.27 | 56.8 (49.92) | 1.71x | Rs 3025.3 (-4.74%) | Rs 3477.4 (+9.49%) | 1 |
-| TECHM | Nifty 50 | Rs 906.35 | 900.57 | 822.66 | 46.12 (45.83) | 1.42x | Rs 879.78 (-2.93%) | Rs 959.49 (+5.86%) | 5 |
-| TITAN | Nifty 50 | Rs 4795.2 | 4723.76 | 4539.12 | 54.15 (52.51) | 1.35x | Rs 4604.86 (-3.97%) | Rs 5175.88 (+7.94%) | 1 |
+| BSE | Nifty 50 | Rs 4149.9 | 3921.35 | 3528.21 | 53.86 (45.25) | 1.86x | Rs 3903.38 (-5.94%) | Rs 4642.94 (+11.88%) | 1 |
+| TECHM | Nifty 50 | Rs 918 | 901.25 | 823.61 | 49.39 (46.12) | 1.25x | Rs 879.78 (-4.16%) | Rs 994.44 (+8.33%) | 5 |
+| M&M | Nifty 50 | Rs 3480.3 | 3344.1 | 3241.77 | 56.28 (48.57) | 1.01x | Rs 3333.25 (-4.23%) | Rs 3774.4 (+8.45%) | 1 |
 
 ## Near-Misses (3/4 Filters, In Uptrend, <= Rs 5,000)
 | Symbol | Index | Close | RSI (prev) | Vol Ratio | SL Risk% | Missing Filter |
 |---|---|---|---|---|---|---|
-| NYKAA | Nifty Midcap 50 | Rs 383.8 | 60.22 (53.51) | 1.76x | 5.4% | RSI(60.22, prev 53.51) |
-| BAJFINANCE | Nifty 50 | Rs 1115.4 | 58.9 (53.26) | 1.68x | 6.91% | RSI(58.9, prev 53.26) |
-| CIPLA | Nifty 50 | Rs 1513.5 | 54.09 (54) | 1.45x | 2.91% | Red candle |
-| LT | Nifty 50 | Rs 4187.5 | 50.96 (50.91) | 1.39x | 3.05% | Red candle |
-| PAYTM | Nifty Midcap 50 | Rs 1700 | 51.14 (40.86) | 1.38x | 7.51% | SL(7.51%) |
-| MAXHEALTH | Nifty 50 | Rs 1102.1 | 55.93 (57.86) | 1.14x | 5.03% | RSI(55.93, prev 57.86) |
+| GRASIM | Nifty 50 | Rs 3120.2 | 50.53 (56.8) | 1.7x | 3.04% | RSI(50.53, prev 56.8) |
+| BAJFINANCE | Nifty 50 | Rs 1104.1 | 55.65 (58.9) | 1.64x | 5.95% | RSI(55.65, prev 58.9) |
+| LT | Nifty 50 | Rs 4200 | 52.42 (50.96) | 1.54x | 3.34% | Red candle |
+| NYKAA | Nifty Midcap 50 | Rs 385.6 | 61.32 (60.22) | 1.53x | 5.84% | RSI(61.32, prev 60.22) |
+| MANKIND | Nifty Midcap 50 | Rs 2846.5 | 61.43 (53.53) | 1.4x | 4.64% | RSI(61.43, prev 53.53) |
+| MARICO | Nifty Midcap 50 | Rs 937.05 | 51.04 (47.61) | 1.33x | 1.88% | SL(1.88%) |
+| JSWSTEEL | Nifty 50 | Rs 1307.1 | 48.65 (42.3) | 1.12x | 2.04% | SL(2.04%) |
+| MAXHEALTH | Nifty 50 | Rs 1115.8 | 58.9 (55.93) | 1.12x | 5.66% | RSI(58.9, prev 55.93) |
 
 *Educational paper-trading simulation only — not SEBI-registered investment advice.*
